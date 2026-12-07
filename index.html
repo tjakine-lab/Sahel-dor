@@ -1,569 +1,331 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahel d’Or – La richesse naturelle du Nord Cameroun</title>
+<meta name="description" content="Sahel d’Or : une sélection de produits du terroir et de produits naturels inspirés des ressources du Nord Cameroun. Renseignements et commandes sur WhatsApp.">
+<meta name="theme-color" content="#174B2D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sahel d’Or – La richesse naturelle du Nord Cameroun">
+<meta property="og:description" content="Produits du terroir et produits naturels du Nord Cameroun. Renseignements et commandes sur WhatsApp.">
+<meta property="og:url" content="https://saheldor.vercel.app/">
+<meta property="og:image" content="https://saheldor.vercel.app/logo.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23174B2D'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='44' font-weight='700' text-anchor='middle' fill='%23D5A323'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Couleurs et polices du dossier de marque : on change une valeur ici, tout le site suit */
+:root{--vert:#174B2D;--or:#D5A323;--ivoire:#F8F4E8;--doux:#829A70;--terre:#B66B45;--encre:#1b2a20;--gris:#4a574d;--blanc:#fffdf7;--filet:#ddd5ba;
+--titre:"Cormorant Garamond",Georgia,serif;--texte:Montserrat,system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.65 var(--texte);color:var(--encre);background:var(--ivoire)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,h4{font-family:var(--titre);color:var(--vert);line-height:1.1;margin:0 0 .45em}
+h2{font-size:clamp(2rem,6vw,2.9rem)}
+h3{font-size:1.7rem}
+h4{font-size:1.45rem;margin-bottom:.15em}
+p{margin:0 0 1em}
+a{color:var(--vert)}
+.w{width:min(1060px,100% - 36px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+section{padding:64px 0}
 
-  <!-- ============ RÉFÉRENCEMENT (SEO) ============ -->
-  <title>Sahel d'Or — Huiles naturelles du Sahel : neem, ricin, sésame</title>
-  <meta name="description" content="Huiles naturelles du Nord Cameroun : huile de neem, huile de ricin, huile de sésame, beurre de karité, feuilles de neem, graines de sésame et fleurs d'hibiscus (bissap). Commande sur WhatsApp, expédition partout au Cameroun.">
-  <meta name="theme-color" content="#7a3b1d">
+header{position:sticky;top:0;z-index:10;background:rgba(248,244,232,.97);border-bottom:1px solid var(--filet)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:62px;gap:14px}
+.marque{font:700 1.75rem var(--titre);color:var(--vert);text-decoration:none}
+nav{display:none}
+nav a{margin-left:22px;text-decoration:none;font-weight:600;font-size:.92rem;color:var(--gris)}
+nav a:hover{color:var(--vert)}
 
-  <!-- Aperçu quand on partage le lien sur WhatsApp / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Sahel d'Or — Huiles naturelles du Sahel">
-  <meta property="og:description" content="Neem, ricin, sésame : des huiles naturelles du Nord Cameroun. Commandez sur WhatsApp.">
-  <meta property="og:url" content="https://saheldor.vercel.app/">
-  <meta property="og:image" content="https://saheldor.vercel.app/apercu.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%22196%22%20fill%3D%22%231f1a17%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%22150%22%20fill%3D%22none%22%20stroke%3D%22%23d4a64a%22%20stroke-width%3D%2220%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%22118%22%20fill%3D%22%23f6efe2%22/%3E%3Cpath%20d%3D%22M200%20100%20C%20250%20132%20258%20196%20200%20262%20C%20142%20196%20150%20132%20200%20100%20Z%22%20fill%3D%22%234f6b2a%22/%3E%3C/svg%3E">
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:2px solid transparent;border-radius:6px;font:700 .95rem var(--texte);text-decoration:none;cursor:pointer;text-align:center}
+.btn-v{background:var(--vert);color:var(--ivoire)}
+.btn-o{background:var(--or);color:var(--vert)}
+.btn-l{border-color:var(--vert);color:var(--vert);background:transparent}
+.btn-s{min-height:44px;padding:0 16px;font-size:.88rem}
+.btn:active{transform:translateY(1px)}
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+.hero{padding:34px 0 56px;text-align:center}
+.logo{width:min(460px,92%);margin:0 auto 18px}
+.hero h1{font-size:clamp(1.9rem,5.4vw,3rem);max-width:21ch;margin:0 auto .5em}
+.hero p{max-width:54ch;margin:0 auto 1.5em;color:var(--gris)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 
-  <style>
-    /* ============ VARIABLES : on change une couleur ici, tout le site suit ============ */
-    :root {
-      --creme: #fbf4e6;
-      --sable: #f1e2c4;
-      --ocre: #c8782a;
-      --terre: #7a3b1d;
-      --or: #e2a93b;
-      --neem: #4f6b2a;
-      --encre: #2b1a10;
-      --doux: #6b5544;
-      --blanc: #fffdf8;
-      --whatsapp: #1f8f4e;
-      --rayon: 18px;
-      --ombre: 0 6px 20px rgba(122, 59, 29, .12);
-      --titre: "Fraunces", Georgia, serif;
-      --texte: "Nunito Sans", system-ui, sans-serif;
-    }
+.titre{max-width:60ch;margin-bottom:34px}
+.titre p{color:var(--gris);margin:0}
+.gamme{border-left:6px solid var(--vert);padding-left:20px;margin-bottom:48px}
+.gamme:last-child{margin-bottom:0}
+.gamme .acc{font:italic 600 1.2rem var(--titre);color:var(--terre);margin-bottom:.8em}
+.note{background:var(--blanc);border:1px dashed var(--doux);border-radius:4px;padding:14px 16px;color:var(--gris);font-size:.92rem;max-width:62ch}
+.grille{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin:20px 0 4px}
+.carte{background:var(--blanc);border:1px solid var(--filet);border-radius:4px;display:flex;flex-direction:column}
+.carte img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.corps{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.corps p{margin:0;font-size:.92rem;color:var(--gris)}
+.fmt{font-weight:600;color:var(--encre)!important}
+.badge{align-self:flex-start;font-size:.8rem;font-weight:600;padding:2px 10px;border:1px solid var(--doux);border-radius:3px;color:var(--gris)}
+.badge.ok{background:var(--vert);border-color:var(--vert);color:var(--ivoire)}
+.prix{font:700 1.7rem var(--titre);color:var(--vert)}
+.qte{display:flex;align-items:center;gap:10px}
+.qte button{width:42px;height:42px;border:1px solid var(--vert);background:var(--ivoire);color:var(--vert);font-size:1.3rem;border-radius:4px;cursor:pointer}
+.qte output{min-width:2ch;text-align:center;font-weight:700}
+.tot{margin-left:auto;font-size:.85rem;color:var(--gris)}
+.corps .btn{margin-top:auto}
+.gamme>.btn{margin-top:14px}
 
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: var(--texte);
-      font-size: 17px;
-      line-height: 1.6;
-      color: var(--encre);
-      background: var(--creme);
-    }
-    img, svg { display: block; max-width: 100%; }
-    a { color: var(--terre); }
-    h1, h2, h3 { font-family: var(--titre); line-height: 1.15; margin: 0 0 .5em; }
-    .conteneur { width: min(1100px, 100% - 40px); margin-inline: auto; }
+#marque{background:var(--vert);color:var(--ivoire)}
+#marque h2,#marque h3{color:var(--ivoire)}
+#marque h3{font-size:1.5rem}
+.lecture{max-width:62ch}
+.duo{display:grid;gap:24px;margin:30px 0}
+.duo div{border-top:3px solid var(--or);padding-top:14px}
 
-    /* Accessibilité : contour visible quand on navigue au clavier */
-    :focus-visible { outline: 3px solid var(--or); outline-offset: 3px; }
+.alt{background:var(--blanc);border-block:1px solid var(--filet)}
+form{display:grid;gap:14px;max-width:520px}
+label{font-weight:600;font-size:.9rem;display:grid;gap:5px}
+input,select{min-height:48px;padding:0 12px;border:1px solid var(--doux);border-radius:4px;background:#fff;font:400 1rem var(--texte);color:var(--encre)}
+.infos{display:grid;gap:26px;margin-top:30px}
+.infos h3{font-size:1.45rem}
+.infos p{color:var(--gris);margin:0 0 .6em}
+.num{font:700 1.8rem var(--titre);color:var(--vert);margin:0 0 .4em}
+footer{background:var(--encre);color:#d9d3bd;padding:34px 0 96px;text-align:center;font-size:.9rem}
+footer strong{font:700 1.5rem var(--titre);color:var(--ivoire)}
+footer p{margin:.3em 0}
+.flottant{position:fixed;right:14px;bottom:14px;z-index:20;box-shadow:0 4px 14px rgba(0,0,0,.28)}
 
-    /* ============ MOTIF SAHEL (dessiné en code : 0 Ko d'image) ============ */
-    .motif {
-      height: 22px;
-      background:
-        linear-gradient(135deg, var(--terre) 25%, transparent 25%) 0 0 / 22px 22px,
-        linear-gradient(225deg, var(--terre) 25%, transparent 25%) 0 0 / 22px 22px,
-        linear-gradient(315deg, var(--ocre) 25%, transparent 25%) 0 0 / 22px 22px,
-        linear-gradient(45deg, var(--ocre) 25%, transparent 25%) 0 0 / 22px 22px,
-        var(--or);
-    }
-
-    /* ============ EN-TÊTE ============ */
-    .entete {
-      position: sticky; top: 0; z-index: 10;
-      background: rgba(251, 244, 230, .95);
-      backdrop-filter: blur(6px);
-      border-bottom: 1px solid var(--sable);
-    }
-    .entete .conteneur { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-    .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--terre); }
-    .logo strong { font-family: var(--titre); font-size: 1.35rem; }
-    .entete nav a { margin-left: 18px; text-decoration: none; font-weight: 700; color: var(--doux); display: none; }
-
-    /* ============ BOUTONS (au moins 48 px de haut : facile au pouce) ============ */
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      min-height: 48px; padding: 0 22px;
-      border: 0; border-radius: 999px;
-      font: 700 1rem var(--texte);
-      text-decoration: none; cursor: pointer;
-      transition: transform .15s ease, box-shadow .15s ease;
-    }
-    .btn:active { transform: scale(.97); }
-    .btn-wa { background: var(--whatsapp); color: #fff; }
-    .btn-wa:hover { box-shadow: 0 6px 16px rgba(31, 143, 78, .35); }
-    .btn-or { background: var(--or); color: var(--encre); }
-    .btn-petit { min-height: 44px; padding: 0 16px; font-size: .95rem; }
-
-    /* ============ ACCROCHE ============ */
-    .accroche {
-      background:
-        radial-gradient(circle at 85% 20%, rgba(226, 169, 59, .35), transparent 45%),
-        linear-gradient(160deg, var(--terre), #a4521f 60%, var(--ocre));
-      color: var(--blanc);
-      padding: 56px 0 64px;
-      overflow: hidden;
-    }
-    .accroche .conteneur { display: grid; gap: 32px; align-items: center; }
-    .etiquette {
-      display: inline-block; padding: 4px 14px; border-radius: 999px;
-      background: rgba(255, 253, 248, .16); font-weight: 700; font-size: .85rem; letter-spacing: .04em;
-      margin-bottom: 14px;
-    }
-    .accroche h1 { font-size: clamp(2.1rem, 7vw, 3.6rem); font-weight: 800; }
-    .accroche h1 span { color: var(--or); }
-    .accroche p { font-size: 1.1rem; max-width: 34ch; opacity: .95; margin: 0 0 26px; }
-    .accroche .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .soleil { width: min(320px, 80%); height: auto; margin-inline: auto; filter: drop-shadow(0 10px 24px rgba(0,0,0,.25)); }
-
-    /* ============ SECTIONS ============ */
-    section { padding: 64px 0; }
-    .intro-section { text-align: center; max-width: 560px; margin: 0 auto 36px; }
-    .intro-section h2 { font-size: clamp(1.7rem, 5vw, 2.4rem); color: var(--terre); }
-    .intro-section p { color: var(--doux); margin: 0; }
-
-    /* ============ PRODUITS ============ */
-    .grille { display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
-    .carte {
-      background: var(--blanc);
-      border-radius: var(--rayon);
-      box-shadow: var(--ombre);
-      overflow: hidden;
-      display: flex; flex-direction: column;
-    }
-    .carte-visuel { height: 170px; display: grid; place-items: center; }
-    .carte-visuel.photo { height: auto; aspect-ratio: 1 / 1; background: #fff; }
-    .carte-visuel.photo img { width: 100%; height: 100%; object-fit: contain; }
-    .carte-corps { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-    .carte h3 { font-size: 1.35rem; margin: 0; }
-    .format { color: var(--doux); font-size: .9rem; font-weight: 600; }
-    .usages { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
-    .usages li { background: var(--sable); border-radius: 999px; padding: 2px 10px; font-size: .82rem; font-weight: 600; }
-    .prix { font-family: var(--titre); font-size: 1.6rem; color: var(--terre); font-weight: 800; }
-    .commande { margin-top: auto; display: flex; flex-direction: column; gap: 12px; }
-    .quantite { display: flex; align-items: center; gap: 10px; }
-    .quantite button {
-      width: 44px; height: 44px; border-radius: 50%;
-      border: 2px solid var(--sable); background: var(--creme);
-      font-size: 1.3rem; font-weight: 700; color: var(--terre); cursor: pointer;
-    }
-    .quantite output { min-width: 2ch; text-align: center; font-weight: 700; font-size: 1.1rem; }
-    .total { margin-left: auto; color: var(--doux); font-size: .92rem; }
-    .total strong { color: var(--encre); }
-
-    .courte { margin: 0; color: var(--doux); font-size: .95rem; }
-    .plus { box-shadow: none; background: var(--creme); border-radius: 12px; margin: 0; }
-    .plus summary { padding: 12px 14px; font-size: .95rem; color: var(--terre); }
-    .plus ul { margin: 0; padding: 0 14px 10px 32px; color: var(--doux); font-size: .92rem; }
-    .plus li { margin-bottom: 6px; }
-    .plus .alerte { margin: 0 14px 14px; padding: 8px 10px; border-radius: 8px; background: #9b1d1d; color: #fff; font-weight: 700; font-size: .85rem; }
-    .gros-ligne { text-align: center; margin: 28px auto 0; max-width: 620px; color: var(--doux); }
-    .gros { background: var(--encre); color: var(--sable); }
-    .gros .intro-section h2 { color: var(--or); }
-    .gros .intro-section p { color: var(--sable); }
-    .gros-liste { list-style: none; padding: 0; margin: 0 auto 28px; max-width: 620px; display: grid; gap: 12px; }
-    .gros-liste li { background: rgba(255,255,255,.07); border-left: 4px solid var(--or); border-radius: 10px; padding: 14px 16px; }
-    .gros .centre { text-align: center; }
-
-    /* ============ POURQUOI NOUS ============ */
-    .atouts { background: var(--sable); }
-    .atouts-grille { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-    .atout { background: var(--blanc); border-radius: var(--rayon); padding: 22px; border-top: 5px solid var(--ocre); }
-    .atout:nth-child(2) { border-color: var(--neem); }
-    .atout:nth-child(3) { border-color: var(--or); }
-    .atout:nth-child(4) { border-color: var(--terre); }
-    .atout h3 { font-size: 1.15rem; color: var(--terre); }
-    .atout p { margin: 0; color: var(--doux); }
-
-    /* ============ COMMENT COMMANDER ============ */
-    .etapes { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; counter-reset: etape; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-    .etapes li { counter-increment: etape; background: var(--blanc); border-radius: var(--rayon); padding: 22px 22px 22px 76px; position: relative; box-shadow: var(--ombre); }
-    .etapes li::before {
-      content: counter(etape);
-      position: absolute; left: 20px; top: 20px;
-      width: 40px; height: 40px; border-radius: 50%;
-      background: var(--terre); color: var(--or);
-      display: grid; place-items: center;
-      font: 800 1.2rem var(--titre);
-    }
-    .etapes strong { display: block; }
-    .etapes span { color: var(--doux); }
-    .infos-pratiques { margin-top: 22px; text-align: center; color: var(--doux); }
-    .relais { margin: 22px auto 0; max-width: 640px; background: var(--blanc); border: 2px solid var(--or); border-radius: var(--rayon); padding: 22px; text-align: center; }
-    .relais h3 { font-size: 1.2rem; color: var(--terre); }
-    .relais p { margin: 6px 0; color: var(--doux); }
-    .relais p strong { color: var(--encre); }
-    .relais .autres { font-size: .92rem; margin-top: 12px; }
-
-    /* ============ FAQ ============ */
-    .faq { max-width: 720px; margin-inline: auto; }
-    details { background: var(--blanc); border-radius: 14px; margin-bottom: 12px; box-shadow: var(--ombre); }
-    summary { padding: 18px 20px; font-weight: 700; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
-    summary::-webkit-details-marker { display: none; }
-    summary::after { content: "+"; color: var(--ocre); font-size: 1.4rem; line-height: 1; }
-    details[open] summary::after { content: "−"; }
-    details p { margin: 0; padding: 0 20px 18px; color: var(--doux); }
-
-    /* ============ PIED DE PAGE ============ */
-    footer { background: var(--encre); color: var(--sable); padding: 40px 0 100px; text-align: center; }
-    footer strong { font-family: var(--titre); font-size: 1.4rem; color: var(--or); }
-    footer p { margin: 8px 0; }
-    footer small { opacity: .7; }
-
-    /* ============ BOUTON WHATSAPP FLOTTANT ============ */
-    .wa-flottant {
-      position: fixed; right: 16px; bottom: 16px; z-index: 20;
-      box-shadow: 0 8px 22px rgba(0, 0, 0, .25);
-    }
-
-    /* ============ ORDINATEUR : on élargit (mobile d'abord !) ============ */
-    @media (min-width: 760px) {
-      .entete nav a { display: inline; }
-      .accroche { padding: 80px 0 90px; }
-      .accroche .conteneur { grid-template-columns: 1.2fr 1fr; }
-      section { padding: 84px 0; }
-    }
-
-    /* Accessibilité : moins d'animations si l'utilisateur le demande */
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .btn { transition: none; }
-    }
-  </style>
+@media(min-width:800px){
+nav{display:block}
+.duo,.infos{grid-template-columns:1fr 1fr}
+.flottant{display:none}
+section{padding:84px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
+<header>
+<div class="w">
+<a class="marque" href="#accueil">Sahel d’Or</a>
+<nav aria-label="Menu principal"><a href="#produits">Produits</a><a href="#marque">Notre marque</a><a href="#revendeur">Revendeurs</a><a href="#contact">Contact et livraison</a></nav>
+<a class="btn btn-v btn-s js-wa" href="#">WhatsApp</a>
+</div>
+</header>
 
-  <!-- ============ EN-TÊTE ============ -->
-  <header class="entete">
-    <div class="conteneur">
-      <a href="#accueil" class="logo" aria-label="Sahel d'Or, retour en haut">
-        <svg width="40" height="40" viewBox="0 0 400 400" aria-hidden="true">
-          <circle cx="200" cy="200" r="196" fill="#1f1a17"/>
-          <circle cx="200" cy="200" r="150" fill="none" stroke="#d4a64a" stroke-width="16"/>
-          <circle cx="200" cy="200" r="118" fill="#f6efe2"/>
-          <path d="M200 100 C 250 132 258 196 200 262 C 142 196 150 132 200 100 Z" fill="#4f6b2a"/>
-          <path d="M200 116 V 252" stroke="#d4a64a" stroke-width="12" stroke-linecap="round"/>
-        </svg>
-        <strong>Sahel d'Or</strong>
-      </a>
-      <nav aria-label="Menu principal">
-        <a href="#produits">Produits</a>
-        <a href="#gros">Vente en gros</a>
-        <a href="#commander">Commander</a>
-        <a href="#questions">Questions</a>
-      </nav>
-    </div>
-  </header>
+<main id="accueil">
+<section class="hero">
+<div class="w">
+<!-- Dépose ton fichier de logo à côté de index.html, sous le nom logo.png -->
+<img class="logo" src="logo.png" width="460" height="307" alt="Logo Sahel d’Or : un S végétal et solaire, avec la signature « La richesse naturelle du Nord Cameroun »" onerror="this.style.display='none'">
+<h1>La richesse naturelle du Nord Cameroun, sélectionnée et valorisée avec soin.</h1>
+<p>Sahel d’Or vous fait découvrir une sélection de produits du terroir et de produits naturels inspirés des ressources du Nord Cameroun.</p>
+<div class="actions">
+<a class="btn btn-v" href="#produits">Découvrir les produits</a>
+<a class="btn btn-o js-wa" href="#">Écrire sur WhatsApp</a>
+</div>
+</div>
+</section>
 
-  <main id="accueil">
+<section id="produits" class="alt">
+<div class="w">
+<div class="titre">
+<h2>Nos produits</h2>
+<p>Trois gammes, développées selon nos possibilités d’approvisionnement et nos exigences de qualité. Un produit n’est proposé à la commande que lorsqu’il est réellement prêt à la vente.</p>
+</div>
+<div id="gammes"></div>
+</div>
+</section>
 
-    <!-- ============ ACCROCHE ============ -->
-    <section class="accroche">
-      <div class="conteneur">
-        <div>
-          <span class="etiquette">NATUREL · NORD CAMEROUN</span>
-          <h1>Les <span>trésors naturels</span> du Sahel, chez vous.</h1>
-          <p>Huiles de neem, de ricin et de sésame, beurre de karité, fleurs d'hibiscus : des produits de l'Extrême-Nord, expédiés partout au Cameroun.</p>
-          <div class="actions">
-            <a href="#produits" class="btn btn-or">Voir les produits</a>
-            <a href="#" class="btn btn-wa js-wa-general">Écrire sur WhatsApp</a>
-          </div>
-        </div>
-        <!-- Logo Sahel d'Or (dessiné en code : net à toutes les tailles) -->
-        <svg class="soleil" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400" role="img" aria-label="Logo Sahel d'Or : badge noir et or avec une feuille de neem et des graines">
-  <defs>
-    <path id="arcHaut" d="M 62 200 A 138 138 0 0 1 338 200"/>
-    <path id="arcBas" d="M 52 200 A 148 148 0 0 0 348 200"/>
-  </defs>
-  <circle cx="200" cy="200" r="196" fill="#1f1a17"/>
-  <circle cx="200" cy="200" r="184" fill="none" stroke="#d4a64a" stroke-width="2.5"/>
-  <circle cx="200" cy="200" r="114" fill="none" stroke="#d4a64a" stroke-width="2.5"/>
-  <circle cx="200" cy="200" r="106" fill="#f6efe2"/>
-  <path d="M 34 200 l 8 -8 l 8 8 l -8 8 z" fill="#d4a64a"/>
-  <path d="M 350 200 l 8 -8 l 8 8 l -8 8 z" fill="#d4a64a"/>
-  <path d="M200 112 C 244 140 250 196 200 254 C 150 196 156 140 200 112 Z" fill="#4f6b2a"/>
-  <path d="M200 124 V 246" stroke="#d4a64a" stroke-width="4" stroke-linecap="round"/>
-  <path d="M200 162 L 224 144 M200 188 L 230 168 M200 214 L 224 198 M200 162 L 176 144 M200 188 L 170 168 M200 214 L 176 198" stroke="#d4a64a" stroke-width="3" stroke-linecap="round"/>
-  <ellipse cx="170" cy="274" rx="10" ry="6" fill="#a4521f" transform="rotate(-25 170 274)"/>
-  <ellipse cx="200" cy="282" rx="10" ry="6" fill="#d4a64a"/>
-  <ellipse cx="230" cy="274" rx="10" ry="6" fill="#a4521f" transform="rotate(25 230 274)"/>
-  <text font-family="Fraunces" font-weight="800" font-size="38" fill="#d4a64a" letter-spacing="4">
-    <textPath href="#arcHaut" xlink:href="#arcHaut" startOffset="50%" text-anchor="middle">SAHEL D'OR</textPath>
-  </text>
-  <text font-family="Nunito Sans" font-weight="800" font-size="16" fill="#d4a64a" letter-spacing="4" dominant-baseline="hanging">
-    <textPath href="#arcBas" xlink:href="#arcBas" startOffset="50%" text-anchor="middle">NATUREL · NORD CAMEROUN</textPath>
-  </text>
-</svg>
-      </div>
-    </section>
-    <div class="motif" aria-hidden="true"></div>
+<section id="marque">
+<div class="w">
+<h2>Notre marque</h2>
+<div class="lecture">
+<p>Sahel d’Or est une marque camerounaise qui met à l’honneur les ressources naturelles du Nord Cameroun. À travers une sélection de produits du terroir et des produits que nous transformons, nous souhaitons faire découvrir la diversité et la richesse de cette région.</p>
+<p>Notre démarche consiste à proposer des produits soigneusement sélectionnés ou préparés, en accordant une attention particulière à leur qualité, leur origine et leur présentation.</p>
+</div>
+<div class="duo">
+<div><h3>Notre mission</h3><p>Valoriser les ressources naturelles du Nord Cameroun en les faisant connaître à travers des produits sélectionnés ou transformés avec soin.</p></div>
+<div><h3>Notre vision</h3><p>Développer une marque camerounaise durable et reconnue, capable de rapprocher les richesses du terroir des consommateurs et des professionnels.</p></div>
+</div>
+<p class="lecture">Nous souhaitons fournir des informations claires sur nos produits, leur nature, leur utilisation et leur origine lorsqu’elle est connue et vérifiable.</p>
+</div>
+</section>
 
-    <!-- ============ PRODUITS (générés depuis la liste PRODUITS plus bas) ============ -->
-    <section id="produits">
-      <div class="conteneur">
-        <div class="intro-section">
-          <h2>Nos produits</h2>
-          <p>Tous nos produits sont préparés sur commande. Choisissez la quantité, puis commandez en un clic sur WhatsApp.</p>
-        </div>
-        <div class="grille" id="grille-produits"></div>
-        <p class="gros-ligne">Vous êtes revendeuse, salon de coiffure, boutique ou restaurant ? <strong>Prix dégressifs pour les commandes importantes.</strong> <a href="#gros">Voir la vente en gros</a></p>
-      </div>
-    </section>
-    <!-- ============ VENTE EN GROS ============ -->
-    <section id="gros" class="gros">
-      <div class="conteneur">
-        <div class="intro-section">
-          <h2>Achetez en gros, gagnez plus</h2>
-          <p>Plus la quantité est grande, plus le prix baisse.</p>
-        </div>
-        <ul class="gros-liste">
-          <li>Nous fournissons les revendeuses, salons de coiffure, boutiques et vendeuses de jus.</li>
-          <li>Livraison en vrac (bidons, sacs) possible : vous conditionnez à votre façon.</li>
-          <li>Tarif établi selon la quantité et la ville de livraison.</li>
-        </ul>
-        <div class="centre">
-          <a href="#" class="btn btn-wa js-wa-gros">Demander un tarif de gros sur WhatsApp</a>
-        </div>
-      </div>
-    </section>
+<section id="revendeur">
+<div class="w">
+<div class="titre">
+<h2>Devenir revendeur</h2>
+<p>Boutiques, salons de beauté, revendeurs et distributeurs : présentez-vous, nous vous répondons sur WhatsApp avec nos conditions et nos tarifs de gros.</p>
+</div>
+<form id="form-revendeur">
+<label>Votre nom<input name="nom" required autocomplete="name"></label>
+<label>Votre ville<input name="ville" required autocomplete="address-level2"></label>
+<label>Votre activité
+<select name="activite" required>
+<option value="">Choisir</option>
+<option>Boutique</option><option>Salon de beauté</option><option>Revendeur</option><option>Distributeur</option><option>Autre</option>
+</select></label>
+<label>Votre téléphone<input name="tel" type="tel" required autocomplete="tel"></label>
+<label>Gammes ou produits recherchés<input name="gammes" placeholder="Beauté, terroir, huiles…"></label>
+<button class="btn btn-v" type="submit">Envoyer ma demande sur WhatsApp</button>
+</form>
+</div>
+</section>
 
+<section id="contact" class="alt">
+<div class="w">
+<h2>Contact et livraison</h2>
+<p class="num js-num"></p>
+<a class="btn btn-v js-wa" href="#">Écrire sur WhatsApp</a>
+<div id="reseaux"></div>
+<div class="infos">
+<div>
+<h3>Commander et payer</h3>
+<p>Écrivez-nous sur WhatsApp pour vos questions et vos commandes. Nous confirmons la disponibilité, le total et le délai de préparation avant tout paiement.</p>
+<p>Paiement par MTN Mobile Money ou Orange Money : acompte de 50 % à la commande, solde à la réception lorsque la livraison se fait par l’un de nos relais.</p>
+</div>
+<div>
+<h3>Livraison</h3>
+<p>Relais à Yaoundé (livraison le lundi), Douala, Ebolowa et Bertoua : jours et mode de remise (chez le relais ou à domicile) confirmés sur WhatsApp.</p>
+<p>Autres villes : expédition par agence de voyage, frais d’expédition à la charge du client.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
 
-    <!-- ============ POURQUOI NOUS ============ -->
-    <section class="atouts">
-      <div class="conteneur">
-        <div class="intro-section">
-          <h2>Pourquoi Sahel d'Or ?</h2>
-        </div>
-        <div class="atouts-grille">
-          <div class="atout"><h3>100 % naturel</h3><p>Des huiles sans parfum ni additif, tirées de graines du Sahel.</p></div>
-          <div class="atout"><h3>Origine locale</h3><p>Des graines de l'Extrême-Nord du Cameroun, travaillées sur place.</p></div>
-          <div class="atout"><h3>Partout au Cameroun</h3><p>Commande par WhatsApp, expédition dans toutes les villes.</p></div>
-          <div class="atout"><h3>Payez à la réception</h3><p>Acompte de 50 % par MTN ou Orange Money, le reste quand vous recevez vos produits.</p></div>
-        </div>
-      </div>
-    </section>
+<footer>
+<div class="w">
+<strong>Sahel d’Or</strong>
+<p>La richesse naturelle du Nord Cameroun</p>
+<p>WhatsApp : <span class="js-num"></span></p>
+<p>© <span id="annee"></span> Sahel d’Or</p>
+</div>
+</footer>
 
-    <!-- ============ COMMENT COMMANDER ============ -->
-    <section id="commander">
-      <div class="conteneur">
-        <div class="intro-section">
-          <h2>Comment commander</h2>
-        </div>
-        <ol class="etapes">
-          <li><strong>Choisissez</strong><span>votre produit et la quantité.</span></li>
-          <li><strong>Envoyez</strong><span>le message WhatsApp déjà rempli.</span></li>
-          <li><strong>Versez 50 %</strong><span>d'acompte par MTN Mobile Money ou Orange Money : votre commande est préparée et envoyée à notre relais.</span></li>
-          <li><strong>Recevez</strong><span>vos produits, puis payez les 50 % restants à la réception.</span></li>
-        </ol>
-        <p class="infos-pratiques"><strong>Préparé sur commande</strong> pour vous garantir des produits frais.</p>
-        <div class="relais">
-          <h3>Livraison par nos relais</h3>
-          <p><strong>Yaoundé</strong> (chaque lundi) · <strong>Douala</strong> · <strong>Ebolowa</strong> · <strong>Bertoua</strong></p>
-          <p>Le jour de livraison et le mode de remise (chez le relais ou à votre domicile) vous sont confirmés sur WhatsApp.</p>
-          <p class="autres">Autres villes : expédition par agence de voyage, frais d'expédition à votre charge.</p>
-        </div>
-      </div>
-    </section>
+<a class="btn btn-o flottant js-wa" href="#">Écrire sur WhatsApp</a>
 
-    <!-- ============ QUESTIONS FRÉQUENTES ============ -->
-    <section id="questions" class="atouts">
-      <div class="conteneur">
-        <div class="intro-section">
-          <h2>Questions fréquentes</h2>
-        </div>
-        <div class="faq">
-          <details>
-            <summary>Pourquoi « préparé sur commande » ?</summary>
-            <p>Nous préparons chaque commande à la demande, pour vous envoyer des produits frais. Le délai de préparation vous est confirmé sur WhatsApp avant le versement de l'acompte.</p>
-          </details>
-          <details>
-            <summary>Comment conserver les huiles ?</summary>
-            <p>À l'abri de la lumière et de la chaleur, bouteille bien fermée. Il peut arriver, rarement, que l'huile de neem se fige quand il fait frais : c'est normal, elle redevient liquide à température ambiante.</p>
-          </details>
-          <details>
-            <summary>Pourquoi l'huile de neem a-t-elle une odeur forte ?</summary>
-            <p>C'est sa nature : une odeur prononcée est le signe d'une huile non désodorisée.</p>
-          </details>
-          <details>
-            <summary>Comment se passe le paiement ?</summary>
-            <p>Après votre message, nous confirmons la disponibilité et le total. Vous versez un acompte de 50 % par MTN Mobile Money ou Orange Money, puis vous payez le reste à la réception de vos produits, après les avoir vus.</p>
-          </details>
-          <details>
-            <summary>Livrez-vous dans ma ville ?</summary>
-            <p>Nous livrons par nos relais à Yaoundé (chaque lundi), Douala, Ebolowa et Bertoua, avec paiement du solde à la réception. Le jour et le mode de remise vous sont confirmés sur WhatsApp. Pour les autres villes, nous expédions par agence de voyage, avec des frais d'expédition à votre charge.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-  </main>
+<script>
+/* ===================== ZONE À MODIFIER ===================== */
+const NUMERO_AGENT = "237694922242";   /* numéro de l’agent WhatsApp */
+const NUMERO_LESLIE = "237655015596";  /* ton numéro personnel */
+/* Numéro affiché et utilisé par tous les boutons.
+   Tant que l’agent ne répond pas aux clients, remplace NUMERO_AGENT par NUMERO_LESLIE. */
+const NUMERO_WHATSAPP = NUMERO_AGENT;
 
-  <!-- ============ PIED DE PAGE ============ -->
-  <footer>
-    <div class="conteneur">
-      <strong>Sahel d'Or</strong>
-      <p>Huiles naturelles du Nord Cameroun</p>
-      <p>WhatsApp : <span class="js-numero-affiche"></span></p>
-      <small>© <span id="annee"></span> Sahel d'Or</small>
-    </div>
-  </footer>
+const FACEBOOK = "";   /* colle ici le lien de ta page Facebook (entre les guillemets) */
+const INSTAGRAM = "";  /* colle ici le lien de ton compte Instagram */
 
-  <a href="#" class="btn btn-wa wa-flottant js-wa-general" aria-label="Nous écrire sur WhatsApp">
-    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
-    Commander
-  </a>
+/* statut: "dispo" = vendable maintenant, "bientot" = pas encore en vente.
+   photo: nom du fichier d’une vraie photo déposée à côté de index.html. */
+const GAMMES = [
+ {nom:"Sahel d’Or Beauté", accroche:"Des soins inspirés des ressources végétales",
+  produits:[
+   {nom:"Savon au neem", format:"Savon solide, 100 g minimum après maturation", prix:1500, statut:"dispo", photo:"savon-neem"},
+   {nom:"Savon au karité", format:"Savon solide, 100 g minimum après maturation", prix:1500, statut:"dispo", photo:"savon-karite"},
+   {nom:"Savon au ricin", format:"Savon solide, 100 g minimum après maturation", prix:1500, statut:"dispo", photo:"savon-ricin"}]},
+ {nom:"Sahel d’Or Terroir", accroche:"Les ressources du terroir du Nord Cameroun",
+  produits:[
+   {nom:"Foléré séché", format:"Sachet de 500 g", prix:1000, statut:"dispo", photo:"folere",
+    desc:"Fleurs séchées de bissap (Hibiscus sabdariffa), à infuser pour préparer des boissons."},
+   {nom:"Graines de sésame", format:"Sachet de 100 g", prix:250, statut:"dispo", photo:"sesame-100g",
+    desc:"Graines de sésame sélectionnées, pour la cuisine : sauces, pain, pâtisseries."},
+   {nom:"Graines de sésame", format:"Sachet de 200 g", prix:500, statut:"dispo", photo:"sesame-200g",
+    desc:"Graines de sésame sélectionnées, pour la cuisine : sauces, pain, pâtisseries."},
+   {nom:"Graines de sésame", format:"Sachet de 500 g", prix:1000, statut:"dispo", photo:"sesame-500g",
+    desc:"Graines de sésame sélectionnées, pour la cuisine : sauces, pain, pâtisseries."},
+   {nom:"Graines de sésame", format:"Sachet de 1 kg", prix:3000, statut:"dispo",
+    desc:"Graines de sésame sélectionnées, pour la cuisine : sauces, pain, pâtisseries."},
+   {nom:"Feuilles de neem séchées", format:"Sachet de 100 g", prix:500, statut:"bientot",
+    desc:"Feuilles séchées. Leurs usages et leurs précautions sont en cours de clarification avant la mise en vente."}]},
+ {nom:"Sahel d’Or Huiles", accroche:"Les huiles végétales et leurs usages",
+  note:"Gamme à venir. Les huiles alimentaires et les huiles cosmétiques seront présentées séparément, avec leur composition, leur origine et leurs précautions, dès que l’approvisionnement et le conditionnement seront validés.",
+  produits:[], prevenir:"Bonjour Sahel d’Or, je souhaite être prévenu(e) du lancement de la gamme Huiles."}
+];
+/* =================== FIN DE LA ZONE À MODIFIER =================== */
 
-  <script>
-    /* =====================================================================
-       ZONE À MODIFIER : numéro et produits.
-       Pour changer un prix, change seulement le nombre après "prix:".
-       ===================================================================== */
+const fmtF = n => n.toLocaleString("fr-FR").replace(/[\u202f\u00a0]/g, " ") + " F CFA";
+const lien = m => "https://wa.me/" + NUMERO_WHATSAPP + "?text=" + encodeURIComponent(m);
+const n = NUMERO_WHATSAPP;
+const numAffiche = "+" + n.slice(0,3) + " " + n.slice(3,4) + " " + n.slice(4,6) + " " + n.slice(6,8) + " " + n.slice(8,10) + " " + n.slice(10);
 
-    // Numéro WhatsApp au format international, sans + ni espaces.
-    const NUMERO_WHATSAPP = "237655015596";
+function carte(p){
+ const dispo = p.statut === "dispo";
+ const ok = dispo && p.prix > 0;
+ const sans = dispo && !(p.prix > 0);
+ const c = document.createElement("article");
+ c.className = "carte";
+ c.innerHTML = (p.photo ? `<img src="${p.photo}.jpg" data-base="${p.photo}" alt="${p.nom}, ${p.format}" loading="lazy" width="640" height="640" onerror="var e=+(this.dataset.e||0),x=['.webp','.png','.jpeg'];if(e<x.length){this.dataset.e=e+1;this.src=this.dataset.base+x[e];}else{this.style.display='none';}">` : "") +
+  `<div class="corps"><span class="badge ${dispo ? "ok" : ""}">${dispo ? "Disponible" : "Bientôt disponible"}</span>
+  <h4>${p.nom}</h4><p class="fmt">${p.format}</p>${p.desc ? `<p>${p.desc}</p>` : ""}
+  ${ok ? `<div class="prix">${fmtF(p.prix)}</div>
+  <div class="qte"><button type="button" class="m" aria-label="Retirer une unité">−</button><output aria-live="polite">1</output><button type="button" class="p" aria-label="Ajouter une unité">+</button><span class="tot">Total : <strong>${fmtF(p.prix)}</strong></span></div>` : ""}
+  ${sans ? `<div class="prix">Prix sur demande</div>` : ""}
+  <a class="btn ${ok ? "btn-v" : "btn-l"} btn-s" href="#" target="_blank" rel="noopener">${ok ? "Commander sur WhatsApp" : sans ? "Demander le prix" : "Me prévenir sur WhatsApp"}</a></div>`;
+ const a = c.querySelector(".btn");
+ let q = 1;
+ const msg = () => ok
+  ? `Bonjour Sahel d’Or, je souhaite commander :\n• ${q} × ${p.nom} (${p.format})\nTotal : ${fmtF(p.prix * q)}\n\nMa ville : `
+  : sans ? `Bonjour Sahel d’Or, quel est le prix de : ${p.nom} (${p.format}) ?`
+  : `Bonjour Sahel d’Or, je souhaite être prévenu(e) dès que ce produit est disponible : ${p.nom}.`;
+ a.href = lien(msg());
+ if (ok){
+  const o = c.querySelector("output"), t = c.querySelector(".tot strong");
+  const maj = () => { o.textContent = q; t.textContent = fmtF(p.prix * q); a.href = lien(msg()); };
+  c.querySelector(".m").onclick = () => { if (q > 1){ q--; maj(); } };
+  c.querySelector(".p").onclick = () => { if (q < 50){ q++; maj(); } };
+ }
+ return c;
+}
 
-    const PRODUITS = [
-      // image : nom du fichier photo, déposé à côté de index.html
-      { nom: "Huile de neem",      format: "Bouteille 1 L", prix: 10000, couleur: "#4f6b2a", image: "IMG_6191.webp",
-        usages: ["Peau", "Cheveux", "Plantes"] ,
-        courte: "Huile traditionnelle du Sahel, appréciée pour le soin de la peau et du cuir chevelu.",
-        details: ["Utilisée en soin de la peau et du cuir chevelu, mélangée à une autre huile.", "Protège naturellement les plantes contre les insectes.", "Son odeur prononcée est normale. Elle peut, rarement, se figer au frais : elle redevient liquide à température ambiante."],
-        alerte: "Usage externe, ne pas avaler. Déconseillée aux femmes enceintes et aux jeunes enfants." },
-      { nom: "Feuilles de neem séchées", format: "Sachet 100 g · Usage externe", prix: 500, couleur: "#4f6b2a",
-        usages: ["Bain", "Cheveux", "Plantes"], feuilles: true, image: "feuilles-neem.webp" ,
-        courte: "Feuilles séchées à l'ombre, pour vos soins traditionnels.",
-        details: ["En décoction, pour le bain ou le rinçage des cheveux.", "Placées dans les réserves de céréales, elles éloignent les insectes."],
-        alerte: "Usage externe. Déconseillées aux femmes enceintes et aux jeunes enfants." },
-      { nom: "Huile de ricin",     format: "Bouteille 1 L", prix: 10000, couleur: "#c8782a", image: "IMG_6192.webp",
-        usages: ["Pousse des cheveux", "Cils", "Peau sèche"] ,
-        courte: "Une huile épaisse, prisée pour nourrir les cheveux, les cils et les sourcils.",
-        details: ["Appliquée sur les pointes, les cils et les sourcils.", "Nourrit les peaux très sèches (coudes, talons)."],
-        alerte: "Usage externe, ne pas avaler." },
-      { nom: "Huile de sésame",    format: "Bouteille 1 L", prix: 5000,  couleur: "#e2a93b", image: "IMG_6193.webp",
-        usages: ["Cuisine", "Massage", "Peau"] ,
-        courte: "Une huile douce au léger goût de noisette, pour la cuisine et le massage.",
-        details: ["En cuisine : sauces, fritures légères, assaisonnement.", "En massage, elle laisse la peau douce."] },
-      { nom: "Graines de sésame",  format: "Sachet 1 kg",   prix: 3000,  couleur: "#d9b77a", image: "IMG_6194.webp",
-        usages: ["Cuisine", "Pâtisserie"], graines: true ,
-        courte: "Des graines du Nord, pour parfumer vos plats.",
-        details: ["Dans les sauces, les beignets, le pain et les pâtisseries.", "Grillées, elles développent un goût plus intense."] },
-      { nom: "Fleurs d'hibiscus séchées", format: "Sachet 500 g", prix: 1000, couleur: "#9b1d3a",
-        usages: ["Bissap", "Infusion", "Jus frais"], fleur: true, image: "hibiscus.webp" ,
-        courte: "Pour préparer votre bissap maison, frais ou chaud.",
-        details: ["Jus de bissap : infuser, filtrer, sucrer, ajouter menthe ou gingembre.", "En infusion chaude, à la belle couleur rouge naturelle."] },
-      // Astuce : prix: null affiche « Prix sur demande »
-      { nom: "Beurre de karité",   format: "1 L",           prix: 3000,  couleur: "#f1e2c4", image: "IMG_6195.webp",
-        usages: ["Peau", "Cheveux", "Lèvres"], pot: true ,
-        courte: "Le beurre du Sahel qui nourrit et protège la peau, les cheveux et les lèvres.",
-        details: ["Pour les peaux sèches, les mains, les talons et les lèvres.", "En soin des cheveux, il nourrit et facilite le coiffage.", "Il fond au contact de la peau, ce qui est normal."] }
-    ];
+const zone = document.getElementById("gammes");
+GAMMES.forEach(g => {
+ const s = document.createElement("div");
+ s.className = "gamme";
+ s.innerHTML = `<h3>${g.nom}</h3><p class="acc">${g.accroche}</p>${g.note ? `<p class="note">${g.note}</p>` : ""}`;
+ if (g.produits.length){
+  const gr = document.createElement("div");
+  gr.className = "grille";
+  g.produits.forEach(p => gr.appendChild(carte(p)));
+  s.appendChild(gr);
+ }
+ if (g.prevenir){
+  const b = document.createElement("a");
+  b.className = "btn btn-l btn-s";
+  b.target = "_blank"; b.rel = "noopener";
+  b.href = lien(g.prevenir);
+  b.textContent = "Être informé(e) du lancement";
+  s.appendChild(b);
+ }
+ zone.appendChild(s);
+});
 
-    /* =====================================================================
-       FIN DE LA ZONE À MODIFIER. Le code ci-dessous construit le site.
-       ===================================================================== */
+document.querySelectorAll(".js-wa").forEach(a => {
+ a.href = lien("Bonjour Sahel d’Or, j’aimerais avoir des informations.");
+ a.target = "_blank"; a.rel = "noopener";
+});
+document.querySelectorAll(".js-num").forEach(e => e.textContent = numAffiche);
 
-    const formatPrix = n => n.toLocaleString("fr-FR").replace(/ | /g, " ") + " F CFA";
-    const lienWhatsApp = message => "https://wa.me/" + NUMERO_WHATSAPP + "?text=" + encodeURIComponent(message);
+const reseaux = document.getElementById("reseaux");
+[["Facebook", FACEBOOK], ["Instagram", INSTAGRAM]].forEach(([nom, url]) => {
+ if (!url) return;
+ const a = document.createElement("a");
+ a.href = url; a.target = "_blank"; a.rel = "noopener";
+ a.className = "btn btn-l btn-s";
+ a.style.margin = "12px 10px 0 0";
+ a.textContent = nom;
+ reseaux.appendChild(a);
+});
 
-    // Dessin du produit (en code, donc ultra léger)
-    function visuel(p) {
-      if (p.graines) {
-        let points = "";
-        const pos = [[90,70],[110,60],[130,72],[100,90],[122,92],[142,86],[80,95],[112,112],[134,108],[96,118],[150,104],[70,80]];
-        pos.forEach(([x, y], i) => points += `<ellipse cx="${x}" cy="${y}" rx="7" ry="4" fill="#fbf4e6" transform="rotate(${i * 37} ${x} ${y})"/>`);
-        return `<svg viewBox="0 0 220 170" width="220" height="170" aria-hidden="true"><path d="M60 60 Q110 20 160 60 L170 140 Q110 160 50 140z" fill="${p.couleur}"/>${points}</svg>`;
-      }
-      if (p.feuilles) {
-        const f = (x, y, a) => `<g transform="rotate(${a} ${x} ${y})"><path d="M${x} ${y-34} C ${x+16} ${y-18} ${x+16} ${y+14} ${x} ${y+34} C ${x-16} ${y+14} ${x-16} ${y-18} ${x} ${y-34} Z" fill="${p.couleur}"/><path d="M${x} ${y-28} V ${y+28}" stroke="#e2a93b" stroke-width="2"/></g>`;
-        return `<svg viewBox="0 0 220 170" width="220" height="170" aria-hidden="true"><path d="M30 140 Q110 110 190 140" stroke="#7a3b1d" stroke-width="5" fill="none" stroke-linecap="round"/>${f(70,92,-35)}${f(110,78,0)}${f(150,92,35)}${f(92,112,-70)}${f(128,112,70)}</svg>`;
-      }
-      if (p.fleur) {
-        const petale = (a) => `<path d="M110 85 C 92 60 98 34 110 28 C 122 34 128 60 110 85 Z" fill="${p.couleur}" transform="rotate(${a} 110 85)"/>`;
-        return `<svg viewBox="0 0 220 170" width="220" height="170" aria-hidden="true">${[0,72,144,216,288].map(petale).join("")}<circle cx="110" cy="85" r="12" fill="#e2a93b"/><path d="M110 85 L 110 60" stroke="#fbf4e6" stroke-width="3" stroke-linecap="round"/><path d="M40 150 q 70 -20 140 0" stroke="#7a3b1d" stroke-width="4" fill="none"/></svg>`;
-      }
-      if (p.pot) {
-        return `<svg viewBox="0 0 220 170" width="220" height="170" aria-hidden="true"><rect x="70" y="50" width="80" height="20" rx="6" fill="#7a3b1d"/><rect x="64" y="68" width="92" height="78" rx="14" fill="${p.couleur}" stroke="#c8782a" stroke-width="3"/><path d="M80 95 h60 M80 110 h60" stroke="#c8782a" stroke-width="3" stroke-dasharray="6 6"/></svg>`;
-      }
-      return `<svg viewBox="0 0 220 170" width="220" height="170" aria-hidden="true">
-        <rect x="98" y="18" width="24" height="18" rx="4" fill="#7a3b1d"/>
-        <path d="M96 36h28v14c14 8 22 20 22 36v52a12 12 0 0 1-12 12H86a12 12 0 0 1-12-12V86c0-16 8-28 22-36z" fill="${p.couleur}"/>
-        <rect x="82" y="92" width="56" height="36" rx="6" fill="#fbf4e6"/>
-        <path d="M86 102 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6" stroke="#c8782a" stroke-width="2.5" fill="none"/>
-        <path d="M110 112c4 5 6 8 6 10a6 6 0 0 1-12 0c0-2 2-5 6-10z" fill="#7a3b1d"/>
-      </svg>`;
-    }
+document.getElementById("form-revendeur").addEventListener("submit", e => {
+ e.preventDefault();
+ const f = new FormData(e.target), g = k => (f.get(k) || "").toString().trim();
+ const m = `Bonjour Sahel d’Or, je souhaite devenir revendeur.\nNom : ${g("nom")}\nVille : ${g("ville")}\nActivité : ${g("activite")}\nTéléphone : ${g("tel")}\nGammes ou produits recherchés : ${g("gammes")}`;
+ window.open(lien(m), "_blank", "noopener");
+});
 
-    function messageCommande(p, qte) {
-      let msg = `Bonjour Sahel d'Or, je souhaite commander :\n• ${qte} × ${p.nom} (${p.format})`;
-      if (p.prix) msg += `\nTotal : ${formatPrix(p.prix * qte)}`;
-      else msg += `\nPouvez-vous m'indiquer le prix ?`;
-      return msg + `\n\nMa ville de livraison : `;
-    }
-
-    const grille = document.getElementById("grille-produits");
-    PRODUITS.forEach((p, i) => {
-      const carte = document.createElement("article");
-      carte.className = "carte";
-      carte.innerHTML = `
-        ${p.image
-          ? `<div class="carte-visuel photo"><img src="${p.image}" alt="${p.nom}, ${p.format}" width="640" height="640" loading="lazy" decoding="async"></div>`
-          : `<div class="carte-visuel" style="background:${p.couleur}22">${visuel(p)}</div>`}
-        <div class="carte-corps">
-          <h3>${p.nom}</h3>
-          <span class="format">${p.format} · Préparé sur commande</span>
-          <ul class="usages" aria-label="Usages">${p.usages.map(u => `<li>${u}</li>`).join("")}</ul>
-          ${p.courte ? `<p class="courte">${p.courte}</p>` : ""}
-          ${p.details ? `<details class="plus"><summary>En savoir plus</summary><ul>${p.details.map(d => `<li>${d}</li>`).join("")}</ul>${p.alerte ? `<p class="alerte">⚠ ${p.alerte}</p>` : ""}</details>` : ""}
-          <div class="prix">${p.prix ? formatPrix(p.prix) : "Prix sur demande"}</div>
-          <div class="commande">
-            <div class="quantite">
-              <button type="button" class="moins" aria-label="Retirer un ${p.nom}">−</button>
-              <output aria-live="polite" aria-label="Quantité">1</output>
-              <button type="button" class="plus" aria-label="Ajouter un ${p.nom}">+</button>
-              ${p.prix ? `<span class="total">Total : <strong>${formatPrix(p.prix)}</strong></span>` : ""}
-            </div>
-            <a class="btn btn-wa btn-petit" href="${lienWhatsApp(messageCommande(p, 1))}" target="_blank" rel="noopener">
-              Commander sur WhatsApp
-            </a>
-          </div>
-        </div>`;
-
-      let qte = 1;
-      const sortie = carte.querySelector("output");
-      const total = carte.querySelector(".total strong");
-      const lien = carte.querySelector(".btn-wa");
-      const maj = () => {
-        sortie.textContent = qte;
-        if (total) total.textContent = formatPrix(p.prix * qte);
-        lien.href = lienWhatsApp(messageCommande(p, qte));
-      };
-      carte.querySelector(".moins").addEventListener("click", () => { if (qte > 1) { qte--; maj(); } });
-      carte.querySelector(".plus").addEventListener("click", () => { if (qte < 50) { qte++; maj(); } });
-      grille.appendChild(carte);
-    });
-
-    // Boutons WhatsApp généraux
-    document.querySelectorAll(".js-wa-general").forEach(a => {
-      a.href = lienWhatsApp("Bonjour Sahel d'Or, j'aimerais avoir des informations sur vos produits.");
-      a.target = "_blank";
-      a.rel = "noopener";
-    });
-
-    document.querySelectorAll(".js-wa-gros").forEach(a => {
-      a.href = lienWhatsApp("Bonjour Sahel d'Or, je souhaite un tarif de gros.\nProduits et quantités : \nMa ville : ");
-      a.target = "_blank";
-      a.rel = "noopener";
-    });
-
-    // Numéro affiché en clair (utile si le lien ne s'ouvre pas)
-    const n = NUMERO_WHATSAPP;
-    document.querySelectorAll(".js-numero-affiche").forEach(el =>
-      el.textContent = "+" + n.slice(0, 3) + " " + n.slice(3, 6) + " " + n.slice(6, 9) + " " + n.slice(9));
-
-    document.getElementById("annee").textContent = new Date().getFullYear();
-  </script>
+document.getElementById("annee").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
